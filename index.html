@@ -269,6 +269,13 @@
                     <span class="leading-snug">Personalização e Otimização de Tarefas com IA</span>
                 </a>
 
+                <a href="#" data-target="tab-planejamento" class="nav-btn flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all text-gray-300 hover:bg-brand-surface hover:text-white group">
+                    <div class="w-8 h-8 shrink-0 rounded-lg bg-brand-surface flex items-center justify-center group-hover:bg-brand-pink/20 group-hover:text-brand-pink transition-colors">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <span class="leading-snug">Planejamento estratégico e pedagógico com IA</span>
+                </a>
+
                 <a href="#" data-target="tab-musicas" class="nav-btn flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all text-gray-300 hover:bg-brand-surface hover:text-white group">
                     <div class="w-8 h-8 rounded-lg bg-brand-surface flex items-center justify-center group-hover:bg-brand-pink/20 group-hover:text-brand-pink transition-colors">
                         <i class="fas fa-music"></i>
@@ -817,6 +824,256 @@
                     </div>
                 </div>
 
+                <!-- ABA: AULA 3, PLANEJAMENTO ESTRATÉGICO E PEDAGÓGICO COM IA -->
+                <div id="tab-planejamento" class="tab-content max-w-4xl mx-auto">
+<h2 class="text-3xl sm:text-4xl font-extrabold mb-2"><span class="text-gradient">Planejamento estratégico e pedagógico com IA</span></h2>
+<p class="text-gray-200 text-lg mb-6">Aula 3 · Planeje uma disciplina com o notebook do Gemini, do primeiro dia ao material do aluno.</p>
+<div id="plan-subnav" class="flex flex-wrap gap-3 mb-6" role="tablist" aria-label="Partes da aula de Planejamento"><button type="button" id="plan-btn-1" role="tab" aria-selected="true" aria-controls="plan-p1" class="px-4 py-2 rounded-xl text-sm font-semibold transition-colors bg-purple-500 text-white"><i class="fas fa-compass mr-2"></i>1 · Visão da aula</button><button type="button" id="plan-btn-2" role="tab" aria-selected="false" aria-controls="plan-p2" class="px-4 py-2 rounded-xl text-sm font-semibold transition-colors bg-brand-surface border border-brand-border text-gray-300 hover:text-white"><i class="fas fa-book-open-reader mr-2"></i>2 · Notebook do professor<i id="plan-lock-2" class="fas fa-lock ml-2 text-xs opacity-80" aria-label="bloqueado"></i></button><button type="button" id="plan-btn-3" role="tab" aria-selected="false" aria-controls="plan-p3" class="px-4 py-2 rounded-xl text-sm font-semibold transition-colors bg-brand-surface border border-brand-border text-gray-300 hover:text-white"><i class="fas fa-users-viewfinder mr-2"></i>3 · Conhecer a turma<i id="plan-lock-3" class="fas fa-lock ml-2 text-xs opacity-80" aria-label="bloqueado"></i></button><button type="button" id="plan-btn-4" role="tab" aria-selected="false" aria-controls="plan-p4" class="px-4 py-2 rounded-xl text-sm font-semibold transition-colors bg-brand-surface border border-brand-border text-gray-300 hover:text-white"><i class="fas fa-clipboard-list mr-2"></i>4 · Planejar a aula<i id="plan-lock-4" class="fas fa-lock ml-2 text-xs opacity-80" aria-label="bloqueado"></i></button><button type="button" id="plan-btn-5" role="tab" aria-selected="false" aria-controls="plan-p5" class="px-4 py-2 rounded-xl text-sm font-semibold transition-colors bg-brand-surface border border-brand-border text-gray-300 hover:text-white"><i class="fas fa-share-nodes mr-2"></i>5 · Notebook do aluno<i id="plan-lock-5" class="fas fa-lock ml-2 text-xs opacity-80" aria-label="bloqueado"></i></button></div>
+<div id="plan-p1" role="tabpanel">
+<div class="rounded-2xl border-2 border-yellow-400/60 bg-yellow-500/10 p-6 mb-8">
+<p class="text-yellow-200 font-extrabold text-lg mb-1"><i class="fas fa-lightbulb mr-2"></i>A ideia desta aula</p>
+<p class="text-gray-100 text-base leading-relaxed">O HubMat não é sobre ferramentas, é sobre <strong class="text-white">método</strong>. Primeiro você conhece a turma, depois prepara a aula. A IA propõe. <strong class="text-white">Você confere e responde pelo que usar.</strong></p>
+</div>
+
+<section class="mb-10" aria-labelledby="plan-b1">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-purple-600/50 to-purple-500/5 border-purple-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-purple-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-route" aria-hidden="true"></i></div>
+<div><h3 id="plan-b1" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">O caminho da aula</h3>
+<p class="text-purple-100 text-sm sm:text-base mt-1">Da disciplina escolhida até o material que o aluno recebe.</p></div></div>
+<p class="text-sm text-gray-200 mb-4">Hoje vamos planejar <strong class="text-white">uma disciplina</strong>. O exemplo da aula é <strong class="text-white">Álgebra Linear e Geometria Analítica</strong>. Professores escolhem uma disciplina que vão lecionar no próximo semestre. Estudantes escolhem uma que vão cursar.</p>
+<div class="grid sm:grid-cols-2 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-book-open-reader mr-2"></i>2 · Notebook do professor</p>
+<p class="text-sm text-gray-300 leading-relaxed">Crie o seu notebook com instruções e fontes.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-users-viewfinder mr-2"></i>3 · Conhecer a turma</p>
+<p class="text-sm text-gray-300 leading-relaxed">Formulário, perfil da turma e pré-requisitos.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-pink-300 text-sm mb-1"><i class="fas fa-clipboard-list mr-2"></i>4 · Planejar a aula</p>
+<p class="text-sm text-gray-300 leading-relaxed">Playbook e slides, sempre conferidos por você.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-emerald-300 text-sm mb-1"><i class="fas fa-share-nodes mr-2"></i>5 · Notebook do aluno</p>
+<p class="text-sm text-gray-300 leading-relaxed">O que os alunos recebem e como proteger os dados.</p></div></div>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 flex items-start gap-3">
+<i class="fas fa-lock text-yellow-300 mt-1" aria-hidden="true"></i>
+<p class="text-sm text-gray-200 leading-relaxed">As partes <strong class="text-white">2 a 5</strong> são liberadas durante a aula, com o <strong class="text-white">código</strong> que a professora informar. Esse mesmo código registra a sua presença.</p>
+</div>
+</section>
+
+<section class="mb-10" aria-labelledby="plan-b2">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-sky-600/50 to-sky-500/5 border-sky-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-sky-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-rotate-left" aria-hidden="true"></i></div>
+<div><h3 id="plan-b2" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Revisão rápida</h3>
+<p class="text-sky-100 text-sm sm:text-base mt-1">O que já vimos e vamos usar hoje.</p></div></div>
+<div class="grid sm:grid-cols-3 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-shield-halved mr-2"></i>Segurança dos dados</p>
+<p class="text-sm text-gray-300 leading-relaxed">Hoje usamos o <strong class="text-white">Gemini com a conta institucional</strong>, que já vem com o compartilhamento de dados desativado. Para o GPT e o Claude, o passo a passo está na aba <strong class="text-white">Segurança de Dados</strong>.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-brain mr-2"></i>Aula 1</p>
+<p class="text-sm text-gray-300 leading-relaxed">Engenharia de prompt. O prompt precisa sempre ser enorme? <strong class="text-white">Não.</strong></p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-sliders mr-2"></i>Aula 2</p>
+<p class="text-sm text-gray-300 leading-relaxed">Instruções gerais, projetos e notebooks, e a skill <strong class="text-white">Fábrica de Instruções</strong>.</p></div></div>
+<p class="text-sm text-gray-200">Hoje o foco é o <strong class="text-white">notebook do Gemini</strong>. Ele tem funções a mais do que os projetos do GPT e do Claude.</p>
+</section>
+
+<section class="mb-10" aria-labelledby="plan-b3">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-emerald-600/50 to-emerald-500/5 border-emerald-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-right-to-bracket" aria-hidden="true"></i></div>
+<div><h3 id="plan-b3" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Entre no Gemini</h3>
+<p class="text-emerald-100 text-sm sm:text-base mt-1">Com a sua conta institucional.</p></div></div>
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-signs-post mr-2 text-emerald-300"></i>Dois caminhos</h4>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-3">
+<p class="text-sm font-bold text-white mb-3"><i class="fas fa-globe mr-2 text-gray-300"></i>Pelo navegador</p>
+<div class="flex flex-wrap items-center gap-2"><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-emerald-500/20 border-emerald-400/50 text-white">Abra o Chrome logado na conta institucional</span><i class="fas fa-arrow-right text-emerald-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-emerald-500/20 border-emerald-400/50 text-white">Pesquise por Gemini</span></div></div>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-3">
+<p class="text-sm font-bold text-white mb-3"><i class="fas fa-grip mr-2 text-gray-300"></i>Pelos nove pontinhos do Google</p>
+<div class="flex flex-wrap items-center gap-2"><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-emerald-500/20 border-emerald-400/50 text-white">Nove pontinhos</span><i class="fas fa-arrow-right text-emerald-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-emerald-500/20 border-emerald-400/50 text-white">Gemini</span></div></div>
+<a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-6 py-3 rounded-xl transition-colors mb-4"><i class="fas fa-arrow-up-right-from-square mr-2"></i>Abrir o Gemini</a>
+<p class="text-sm text-gray-300 mb-2">Confira no canto superior direito se aparece o <strong class="text-white">seu e-mail institucional</strong>.</p>
+<p class="text-xs text-gray-400">Sem conta institucional? Faça o mesmo trabalho com um projeto no GPT ou no Claude. Nesta aula, o foco é o notebook do Gemini.</p>
+</section>
+
+<section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6" aria-labelledby="plan-m1">
+<h3 id="plan-m1" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Entre no Gemini com a <strong class="text-white">conta institucional</strong>.</li><li>Pense na disciplina que você vai planejar.</li><li>Quando a professora informar o código, vá para a parte 2.</li></ol>
+<button type="button" data-plan-ir="2" class="mt-5 bg-purple-500 hover:bg-purple-400 text-white font-bold px-6 py-3 rounded-xl transition-colors"><i class="fas fa-lock mr-2"></i>Ir para a parte 2</button>
+</section>
+</div>
+<div id="plan-bloqueio" class="hidden rounded-2xl bg-black/25 border-2 border-pink-400/50 p-6 text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-brand-pink/20 text-brand-pink mb-3"><i class="fas fa-lock text-3xl"></i></div>
+<h4 class="text-xl font-extrabold text-white mb-2">Conteúdo liberado durante a aula</h4>
+<p class="text-gray-300 text-sm mb-5">Quando a professora informar o código da aula, digite-o abaixo. É o mesmo código usado para registrar a presença.</p>
+<form id="plan-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+<label for="plan-codigo" class="sr-only">Código da aula</label>
+<input id="plan-codigo" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40" placeholder="Código da aula" class="glass-input flex-1 px-4 py-3 rounded-xl text-sm">
+<button type="submit" class="bg-brand-pink hover:bg-brand-purple text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors"><i class="fas fa-unlock-alt mr-2"></i>Liberar</button>
+</form>
+<p id="plan-msg" role="status" class="text-sm mt-4 min-h-[1.25rem]"></p>
+</div>
+<div id="plan-liberado" class="hidden rounded-xl bg-green-500/10 border border-green-500/40 p-4 mb-5">
+<p class="text-sm text-green-200"><i class="fas fa-unlock mr-2"></i><strong>Aula liberada.</strong> Sua presença nesta aula também está registrada.</p>
+</div>
+<div id="plan-p2" role="tabpanel" class="hidden">
+<section class="mb-10" aria-labelledby="plan-b4">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-sky-600/50 to-sky-500/5 border-sky-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-sky-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-book-open-reader" aria-hidden="true"></i></div>
+<div><h3 id="plan-b4" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Notebook do professor</h3>
+<p class="text-sky-100 text-sm sm:text-base mt-1">O seu bastidor. Só você usa e vê.</p></div></div>
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-folder-plus mr-2 text-sky-300"></i>1. Crie o notebook</h4>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-3">
+<p class="text-sm font-bold text-white mb-3"><i class="fas fa-gem mr-2 text-gray-300"></i>No Gemini</p>
+<div class="flex flex-wrap items-center gap-2"><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500/20 border-sky-400/50 text-white">Barra lateral esquerda</span><i class="fas fa-arrow-right text-sky-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500/20 border-sky-400/50 text-white">Notebooks</span><i class="fas fa-arrow-right text-sky-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500/20 border-sky-400/50 text-white">Novo notebook</span><i class="fas fa-arrow-right text-sky-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500 border-sky-300 text-white">Nome e objetivo</span></div></div>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-4">
+<p class="text-sm text-gray-200 mb-2"><strong class="text-white">Nome:</strong> disciplina e semestre.</p>
+<p class="text-sm text-white bg-black/30 border border-brand-border rounded-lg p-3 mb-2">Álgebra Linear e Geometria Analítica, 2027/1</p>
+<p class="text-sm text-gray-300"><strong class="text-white">Objetivo:</strong> uma frase sobre o que este notebook vai fazer por você. Cada pessoa cria o seu. A professora cria um junto com a turma.</p>
+</div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-industry mr-2 text-sky-300"></i>2. Escreva as instruções com a Fábrica</h4>
+<p class="text-sm text-gray-200 mb-3">Use a skill da aula 2. Quando ela perguntar o destino, escolha <strong class="text-white">notebook do Gemini</strong>. Depois, copie o texto pronto e cole nas configurações do notebook.</p>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-3">
+<p class="text-sm font-bold text-white mb-3"><i class="fas fa-gear mr-2 text-gray-300"></i>Onde colar</p>
+<div class="flex flex-wrap items-center gap-2"><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500/20 border-sky-400/50 text-white">Três pontinhos, no canto superior direito</span><i class="fas fa-arrow-right text-sky-300" aria-hidden="true"></i><span class="sr-only">depois</span><span class="px-3 py-2 rounded-lg border text-sm font-semibold bg-sky-500 border-sky-300 text-white">Configurações do notebook</span></div></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-file-circle-plus mr-2 text-sky-300"></i>3. Adicione as fontes</h4>
+<p class="text-sm text-gray-200 mb-3">Coloque o que você já tem da disciplina:</p>
+<div class="grid sm:grid-cols-3 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-file-lines mr-2"></i>Documentos</p>
+<p class="text-sm text-gray-300 leading-relaxed">O PPC do curso e o plano de ensino da disciplina.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-book mr-2"></i>Bibliografia</p>
+<p class="text-sm text-gray-300 leading-relaxed">Livros e textos que você usa.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-sky-300 text-sm mb-1"><i class="fas fa-folder-open mr-2"></i>Materiais antigos</p>
+<p class="text-sm text-gray-300 leading-relaxed">Listas, slides e provas de semestres anteriores.</p></div></div>
+<div class="rounded-2xl border-2 border-yellow-400/60 bg-yellow-500/10 p-5 mb-5">
+<p class="text-yellow-200 font-extrabold mb-1"><i class="fas fa-circle-info mr-2"></i>Vídeo do YouTube como fonte</p>
+<p class="text-sm text-gray-100 leading-relaxed">O notebook lê só a <strong class="text-white">legenda</strong> do vídeo. Vídeo sem fala ou sem legenda pode dar erro, e o que aparece só na tela (slides, gráficos e fórmulas) não entra. Para isso, suba o slide ou um PDF de apoio.</p></div>
+<section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6 mt-8" aria-labelledby="plan-m2">
+<h3 id="plan-m2" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Crie o notebook da sua disciplina, com nome e objetivo.</li><li>Gere as instruções com a <strong class="text-white">Fábrica de Instruções</strong> e cole nas configurações.</li><li>Adicione pelo menos <strong class="text-white">duas fontes</strong>: o plano de ensino e um material da disciplina.</li></ol></section>
+</section>
+</div>
+<div id="plan-p3" role="tabpanel" class="hidden">
+<section class="mb-10" aria-labelledby="plan-b5">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-amber-600/50 to-amber-500/5 border-amber-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-users-viewfinder" aria-hidden="true"></i></div>
+<div><h3 id="plan-b5" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Conhecer a turma</h3>
+<p class="text-amber-100 text-sm sm:text-base mt-1">Antes de planejar, entenda para quem você vai ensinar.</p></div></div>
+<p class="text-sm text-gray-200 mb-4">Você já tem a ementa e as fontes. Falta saber <strong class="text-white">quem são os seus alunos</strong>: do que têm medo, o que os motiva e que base trazem para a disciplina.</p>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-clipboard-question mr-2 text-amber-300"></i>1. Formulário do primeiro dia</h4>
+<p class="text-sm text-gray-200 mb-3">Um Google Forms que os alunos respondem no primeiro dia de aula. Ele guia as suas aulas. <strong class="text-white">Sem pedir nome nem e-mail.</strong></p>
+<div class="grid sm:grid-cols-2 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-user-graduate mr-2"></i>Perfil e pré-requisitos</p>
+<p class="text-sm text-gray-300 leading-relaxed">Disciplinas relacionadas já cursadas, segurança de 1 a 5 e horas de estudo por semana.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-lightbulb mr-2"></i>Conhecimentos prévios</p>
+<p class="text-sm text-gray-300 leading-relaxed">Poucas questões curtas, cada uma com "não sei" e uma escala de confiança.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-comments mr-2"></i>Experiências recentes</p>
+<p class="text-sm text-gray-300 leading-relaxed">Quando se envolveu, quando se distanciou, o que mais ajudou e o que confundiu.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-heart-pulse mr-2"></i>Expectativas, medos e motivações</p>
+<p class="text-sm text-gray-300 leading-relaxed">O que imagina estudar, o que espera e o que preocupa.</p></div></div>
+<div class="rounded-xl border-2 border-dashed border-gray-400/50 bg-black/20 p-4 mb-4">
+<p class="text-sm font-bold text-white mb-1"><i class="fas fa-hourglass-half mr-2 text-gray-300"></i>Modelo do formulário <span class="ml-2 text-xs font-bold uppercase tracking-wider text-yellow-300">Em breve nesta aba</span></p>
+<p class="text-sm text-gray-300 leading-relaxed">O link para copiar o formulário pronto e adaptar à sua disciplina será colocado aqui.</p></div>
+<div class="rounded-2xl border-2 border-yellow-400/60 bg-yellow-500/10 p-5 mb-5">
+<p class="text-yellow-200 font-extrabold mb-1"><i class="fas fa-triangle-exclamation mr-2"></i>Perfil não é "estilo" de aprendizagem</p>
+<p class="text-sm text-gray-100 leading-relaxed">Pesquisas, como a de Pashler e colegas (2008), não encontraram apoio para planejar o ensino por estilos como visual, auditivo ou cinestésico. Por isso o formulário pergunta sobre experiências, base e medos.</p></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-table mr-2 text-amber-300"></i>2. Das respostas ao perfil da turma</h4>
+<p class="text-sm text-gray-200 mb-3">O Forms gera uma planilha. Hoje vamos treinar com uma planilha <strong class="text-white">fictícia</strong>, só para aprender o caminho.</p>
+<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Coloque a planilha como fonte no <strong class="text-white">notebook do professor</strong>.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Peça ao notebook um <strong class="text-white">aluno representante da turma</strong>: o que mais apareceu nas respostas.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Leia o resultado com cuidado. Exemplo: muitos com medo de reprovar, de não concluir, ou com dificuldade em demonstrações.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Salve o resultado como o <strong class="text-white">MDPA</strong>, a matriz de diagnóstico e performance do aluno.</span></li></ol>
+<div class="rounded-2xl border-2 border-red-400/60 bg-red-500/10 p-5 mb-5">
+<p class="text-red-200 font-extrabold mb-1"><i class="fas fa-user-shield mr-2"></i>Os dados da turma ficam só com você</p>
+<p class="text-sm text-gray-100 leading-relaxed">A planilha e o MDPA ficam <strong class="text-white">somente no notebook do professor</strong>. Eles nunca vão para o notebook que os alunos recebem.</p></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-list-check mr-2 text-amber-300"></i>3. Pré-requisitos da primeira aula</h4>
+<p class="text-sm text-gray-200 mb-3">Você não sabe como o aluno chega. Para entender matrizes com frações, ele precisa somar e multiplicar frações. Então mapeie os pré-requisitos <strong class="text-white">só dos dois primeiros conteúdos da ementa</strong>.</p>
+<div class="grid sm:grid-cols-3 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-magnifying-glass mr-2"></i>Mapear</p>
+<p class="text-sm text-gray-300 leading-relaxed">O que o aluno precisa saber antes do conteúdo 1 e do conteúdo 2.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-gamepad mr-2"></i>Quiz divertido</p>
+<p class="text-sm text-gray-300 leading-relaxed">Aplicado na primeira aula, para não perder uma aula inteira.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-amber-300 text-sm mb-1"><i class="fas fa-forward mr-2"></i>Depois</p>
+<p class="text-sm text-gray-300 leading-relaxed">A partir da segunda aula você já conhece a turma. Usar a skill de novo é opcional.</p></div></div>
+<div class="rounded-xl border-2 border-dashed border-gray-400/50 bg-black/20 p-4 mb-4">
+<p class="text-sm font-bold text-white mb-1"><i class="fas fa-hourglass-half mr-2 text-gray-300"></i>Skill de pré-requisitos <span class="ml-2 text-xs font-bold uppercase tracking-wider text-yellow-300">Em breve nesta aba</span></p>
+<p class="text-sm text-gray-300 leading-relaxed">Ela lê a ementa dentro do notebook e levanta os pré-requisitos dos primeiros conteúdos. A skill será disponibilizada aqui.</p></div>
+<section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6 mt-8" aria-labelledby="plan-m3">
+<h3 id="plan-m3" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Adapte o formulário à sua disciplina.</li><li>Com a planilha fictícia, gere o <strong class="text-white">perfil do aluno representante da turma</strong>.</li><li>Liste os pré-requisitos dos dois primeiros conteúdos da ementa.</li></ol></section>
+</section>
+</div>
+<div id="plan-p4" role="tabpanel" class="hidden">
+<section class="mb-10" aria-labelledby="plan-b6">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-pink-600/50 to-pink-500/5 border-pink-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-pink-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-clipboard-list" aria-hidden="true"></i></div>
+<div><h3 id="plan-b6" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Planejar a aula</h3>
+<p class="text-pink-100 text-sm sm:text-base mt-1">Playbook e slides, feitos por uma skill e conferidos por você.</p></div></div>
+<p class="text-sm text-gray-200 mb-4">Agora você tem as instruções, a ementa, o MDPA e os pré-requisitos. Uma skill de planejamento lê tudo isso e prepara a aula.</p>
+<div class="grid sm:grid-cols-3 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-pink-300 text-sm mb-1"><i class="fas fa-book-bookmark mr-2"></i>Playbook</p>
+<p class="text-sm text-gray-300 leading-relaxed">Um por aula, bem detalhado, com espaços para o aluno resolver exercícios, se você quiser.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-pink-300 text-sm mb-1"><i class="fas fa-display mr-2"></i>Slides</p>
+<p class="text-sm text-gray-300 leading-relaxed">Guiam o professor durante a aula, seguindo o playbook.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-pink-300 text-sm mb-1"><i class="fas fa-palette mr-2"></i>Seu estilo</p>
+<p class="text-sm text-gray-300 leading-relaxed">A skill pergunta cores, contatos, horário de dúvidas e links.</p></div></div>
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-wand-magic-sparkles mr-2 text-pink-300"></i>Como usar</h4>
+<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Baixe a skill de planejamento de aula e instale na sua IA.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Responda às perguntas: como quer preparar a aula, tempo disponível e identidade visual.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Receba o <strong class="text-white">playbook</strong> e os <strong class="text-white">slides</strong> da primeira aula.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Ajuste o que precisar, inclusive nos slides.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">5</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Das próximas aulas em diante, você só gera o playbook e os slides.</span></li></ol>
+<div class="rounded-xl border-2 border-dashed border-gray-400/50 bg-black/20 p-4 mb-4">
+<p class="text-sm font-bold text-white mb-1"><i class="fas fa-hourglass-half mr-2 text-gray-300"></i>Skill de planejamento de aula <span class="ml-2 text-xs font-bold uppercase tracking-wider text-yellow-300">Em breve nesta aba</span></p>
+<p class="text-sm text-gray-300 leading-relaxed">O botão para baixar a skill será colocado aqui, assim como acontece com a Fábrica de Instruções.</p></div>
+<div class="rounded-2xl border-2 border-red-400/60 bg-red-500/10 p-5 mb-5">
+<p class="text-red-200 font-extrabold mb-1"><i class="fas fa-user-check mr-2"></i>Conferir tudo é obrigação</p>
+<p class="text-sm text-gray-100 leading-relaxed">Em Matemática, o material gerado pode errar com muita segurança. <strong class="text-white">Você resolve ou revisa tudo</strong> antes de usar. Depois de conferido e aprovado, o material segue para o notebook do aluno.</p></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-bell mr-2 text-pink-300"></i>Fechamento de cada aula</h4>
+<p class="text-sm text-gray-200 mb-3">Ao terminar a aula, registre como foi. A skill lê esse registro ao preparar a próxima aula e sabe de onde continuar, mesmo se a aula parou no meio.</p>
+<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">O objetivo desta aula era cumprido? Deu para dar a aula toda?</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Onde os alunos travaram?</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">O que retomar na próxima aula?</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-pink-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Houve imprevisto? Em que ponto a aula parou?</span></li></ol>
+<p class="text-xs text-gray-400 mb-4">Dica: programe um lembrete no calendário ou no celular para o fim da aula. Dê ao registro um nome padrão, como "Fechamento, aula 3, data".</p>
+<section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6 mt-8" aria-labelledby="plan-m4">
+<h3 id="plan-m4" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Gere o playbook e os slides da <strong class="text-white">primeira aula</strong> da sua disciplina.</li><li>Confira tudo e corrija o que precisar.</li><li>Anote as quatro perguntas de fechamento onde você vai lembrar delas.</li></ol></section>
+</section>
+</div>
+<div id="plan-p5" role="tabpanel" class="hidden">
+<section class="mb-10" aria-labelledby="plan-b7">
+<div class="flex items-center gap-5 rounded-2xl border bg-gradient-to-r from-emerald-600/50 to-emerald-500/5 border-emerald-400/50 p-6 mb-5">
+<div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-share-nodes" aria-hidden="true"></i></div>
+<div><h3 id="plan-b7" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Notebook do aluno</h3>
+<p class="text-emerald-100 text-sm sm:text-base mt-1">O que os alunos recebem, sem expor dados da turma.</p></div></div>
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-clone mr-2 text-emerald-300"></i>Dois notebooks, dois papéis</h4>
+<div class="grid sm:grid-cols-2 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-emerald-300 text-sm mb-1"><i class="fas fa-lock mr-2"></i>Notebook do professor</p>
+<p class="text-sm text-gray-300 leading-relaxed">Privado. Tem as conversas, o MDPA, a planilha da turma e as suas instruções. É onde você trabalha com o Gemini.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="font-bold text-emerald-300 text-sm mb-1"><i class="fas fa-eye mr-2"></i>Notebook do aluno</p>
+<p class="text-sm text-gray-300 leading-relaxed">Limpo e compartilhado. Só leva o que o aluno pode ver: playbook aprovado, bibliografia, datas e artefatos.</p></div></div>
+<p class="text-sm text-gray-200 mb-4">Por que separar? Segundo a ajuda oficial do Google, notebook com conversas do Gemini <strong class="text-white">não pode ser compartilhado</strong>, e notebook compartilhado não aparece no Gemini. Por isso você cria um notebook novo para os alunos.</p>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-list-ol mr-2 text-emerald-300"></i>Como montar</h4>
+<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-emerald-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Crie um <strong class="text-white">novo notebook</strong> para a turma.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-emerald-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Coloque como fonte o <strong class="text-white">playbook aprovado</strong>, a bibliografia que você escolher e, se quiser, a data da prova.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-emerald-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Gere os <strong class="text-white">artefatos</strong> no estúdio: mapa mental, vídeo curto e outros.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-emerald-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Compartilhe o notebook com os alunos por link.</span></li></ol>
+<div class="rounded-2xl border-2 border-yellow-400/60 bg-yellow-500/10 p-5 mb-5">
+<p class="text-yellow-200 font-extrabold mb-1"><i class="fas fa-circle-info mr-2"></i>O que o aluno consegue fazer</p>
+<p class="text-sm text-gray-100 leading-relaxed">Só <strong class="text-white">conversar com o conteúdo</strong> e usar o que você preparou. Ele não altera fontes nem artefatos. Skills não funcionam dentro do notebook, por isso a Fábrica de Instruções roda do seu lado e você cola o texto pronto.</p></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-hourglass-half mr-2 text-emerald-300"></i>Artefatos demoram, prepare antes</h4>
+<p class="text-sm text-gray-200 mb-3">Gerar um vídeo ou um mapa mental leva tempo. Na aula, a professora leva alguns artefatos <strong class="text-white">prontos</strong> e mostra também como se faz.</p>
+<div class="rounded-xl border-2 border-dashed border-gray-400/50 bg-black/20 p-4 mb-4">
+<p class="text-sm font-bold text-white mb-1"><i class="fas fa-hourglass-half mr-2 text-gray-300"></i>Skill de artefatos <span class="ml-2 text-xs font-bold uppercase tracking-wider text-yellow-300">Em breve nesta aba</span></p>
+<p class="text-sm text-gray-300 leading-relaxed">Ela lê o playbook da aula dentro do notebook e escreve o prompt de cada artefato que você quiser, como vídeo curto ou mapa mental, de acordo com o playbook.</p></div>
+<div class="rounded-xl border-2 border-dashed border-gray-400/50 bg-black/20 p-4 mb-4">
+<p class="text-sm font-bold text-white mb-1"><i class="fas fa-hourglass-half mr-2 text-gray-300"></i>Instruções de aprendizado guiado <span class="ml-2 text-xs font-bold uppercase tracking-wider text-yellow-300">Em breve nesta aba</span></p>
+<p class="text-sm text-gray-300 leading-relaxed">A Fábrica de Instruções vai ganhar uma opção para o notebook do aluno: o notebook não entrega a resposta direta, faz perguntas e dá dicas por etapas, para o aluno chegar lá sozinho.</p></div>
+
+<h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-user-shield mr-2 text-emerald-300"></i>Privacidade</h4>
+<div class="rounded-2xl border-2 border-red-400/60 bg-red-500/10 p-5 mb-5">
+<p class="text-red-200 font-extrabold mb-1"><i class="fas fa-ban mr-2"></i>Regra central</p>
+<p class="text-sm text-gray-100 leading-relaxed">O notebook do aluno <strong class="text-white">nunca</strong> recebe planilha de respostas, notas, MDPA ou qualquer dado da turma.</p></div>
+<ul class="text-sm text-gray-200 space-y-2 mb-4 list-disc pl-5">
+<li>Avise a turma, logo no primeiro dia, que vocês vão usar o notebook.</li>
+<li>Combine que dados pessoais e assuntos íntimos não entram nas conversas.</li>
+<li>Link comum de compartilhamento não mostra o uso de cada aluno. Na educação básica, a Sala de Aula pode mostrar resumos da atividade, então use com aviso claro.</li>
+</ul>
+<section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6 mt-8" aria-labelledby="plan-m5">
+<h3 id="plan-m5" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Crie o notebook do aluno e coloque o playbook aprovado como fonte.</li><li>Escolha <strong class="text-white">um artefato</strong> para gerar, por exemplo um mapa mental.</li><li>Confira que nada da turma (planilha, MDPA, notas) foi para esse notebook.</li></ol></section>
+</section>
+</div>
+</div>
+
                 <!-- ABA: MÚSICAS DAS AULAS -->
                 <div id="tab-musicas" class="tab-content max-w-3xl mx-auto">
                     <h2 class="text-3xl sm:text-4xl font-extrabold mb-2"><span class="text-gradient">Músicas das aulas</span></h2>
@@ -1280,7 +1537,7 @@
             carregarEtapa3Admin();
             carregarAulasAdmin();
             carregarRodape(); carregarMeusDepoimentos(); carregarDepoimentosAdmin();
-            carregarPerfil().then(carregarMeusCertificados); verificarSkillLiberada();
+            carregarPerfil().then(carregarMeusCertificados); verificarSkillLiberada(); verificarPlanLiberada();
 
             authView.classList.add('hidden');
             appView.classList.remove('hidden');
@@ -1459,7 +1716,7 @@
             resetEtapa3();
             limparCaderno(); limparDepoimentos();
             state.perfil = null; fecharPerfil(); atualizarPerfilNaTela();
-            document.getElementById('meus-certificados').innerHTML = ''; skillLiberar(false); document.getElementById('au-lista').innerHTML = ''; document.getElementById('au-presentes').classList.add('hidden');
+            document.getElementById('meus-certificados').innerHTML = ''; skillLiberar(false); planLiberar(false); document.getElementById('au-lista').innerHTML = ''; document.getElementById('au-presentes').classList.add('hidden');
             dashboardPromptCount.textContent = '0';
             state.prompts = []; state.conteudo = {}; state.isAdmin = false;
             document.getElementById('prompt-grid').innerHTML = '';
@@ -1991,6 +2248,7 @@
                 msgPresenca('Presença registrada na aula "' + aula.titulo + '".', 'text-green-300');
                 carregarMeusCertificados();
                 if (codigo === SKILL_AULA) skillLiberar(true);
+                if (codigo === PLAN_AULA) planLiberar(true);
             } catch (err) { msgPresenca('Não foi possível registrar. A presença pode estar encerrada ou sem conexão.', 'text-red-300'); }
         });
 
@@ -2129,6 +2387,65 @@
             }
             [1, 2, 3].forEach(i => { const b = document.getElementById('pers-btn-' + i); if (b) b.addEventListener('click', () => mostrarParte(i)); });
         })();
+
+
+        // === AULA 3: Planejamento estratégico e pedagógico com IA (partes 2 a 5 liberadas pelo código da aula) ===
+        const PLAN_AULA = 'planejamento';
+        let planLiberada = false, planParte = 1;
+        const PLAN_CORES = { 1: 'purple', 2: 'sky', 3: 'amber', 4: 'pink', 5: 'emerald' };
+        function planAtualizar() {
+            for (let i = 1; i <= 5; i++) {
+                const p = document.getElementById('plan-p' + i), b = document.getElementById('plan-btn-' + i), l = document.getElementById('plan-lock-' + i);
+                if (!p || !b) continue;
+                const ativo = i === planParte;
+                p.classList.toggle('hidden', !(ativo && (i === 1 || planLiberada)));
+                b.setAttribute('aria-selected', ativo ? 'true' : 'false');
+                b.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition-colors ' + (ativo
+                    ? 'bg-' + PLAN_CORES[i] + '-500 text-white'
+                    : 'bg-brand-surface border border-brand-border text-gray-300 hover:text-white');
+                if (l) l.classList.toggle('hidden', planLiberada);
+            }
+            document.getElementById('plan-bloqueio').classList.toggle('hidden', !(planParte > 1 && !planLiberada));
+            document.getElementById('plan-liberado').classList.toggle('hidden', !(planParte > 1 && planLiberada));
+        }
+        function planMostrar(n) { planParte = n; planAtualizar(); }
+        function planLiberar(liberada) { planLiberada = liberada; planAtualizar(); }
+        async function verificarPlanLiberada() {
+            try {
+                const s = await getDoc(doc(db, 'presencas', PLAN_AULA + '__' + state.currentUser.uid));
+                planLiberar(s.exists());
+            } catch (e) { planLiberar(false); }
+        }
+        function msgPlan(texto, cor) {
+            const m = document.getElementById('plan-msg');
+            m.textContent = texto; m.className = 'text-sm mt-4 min-h-[1.25rem] ' + (cor || 'text-gray-300');
+        }
+        document.getElementById('plan-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!state.perfil) { abrirPerfil(true); return; }
+            const campo = document.getElementById('plan-codigo');
+            const codigo = normSenha(campo.value);
+            if (codigo.length < 4) { msgPlan('Digite o código completo informado na aula.', 'text-yellow-300'); return; }
+            if (codigo !== PLAN_AULA) { msgPlan('Código inválido. Confira com a professora.', 'text-red-300'); return; }
+            msgPlan('Verificando...', 'text-gray-300');
+            try {
+                const snap = await getDoc(doc(db, 'aulas', codigo));
+                if (!snap.exists()) { msgPlan('Código inválido. Confira com a professora.', 'text-red-300'); return; }
+                if (!snap.data().aberta) { msgPlan('O registro desta aula está encerrado.', 'text-yellow-300'); return; }
+                await setDoc(doc(db, 'presencas', codigo + '__' + state.currentUser.uid), {
+                    aulaId: codigo, uid: state.currentUser.uid, nome: state.perfil.nomeCompleto, email: state.currentUser.email, em: serverTimestamp()
+                });
+                campo.value = ''; msgPlan('', 'text-gray-300');
+                planLiberar(true);
+                carregarMeusCertificados();
+                showToast('Aula liberada e presença registrada.', 'success');
+            } catch (err) { msgPlan('Não foi possível liberar agora. Tente de novo ou use a aba Presença e Declaração.', 'text-red-300'); }
+        });
+        [1, 2, 3, 4, 5].forEach(i => { const b = document.getElementById('plan-btn-' + i); if (b) b.addEventListener('click', () => planMostrar(i)); });
+        document.getElementById('tab-planejamento').addEventListener('click', (e) => {
+            const b = e.target.closest('[data-plan-ir]'); if (b) planMostrar(parseInt(b.dataset.planIr, 10));
+        });
+        planAtualizar();
 
         // ---- Músicas das aulas (arquivos na pasta audio/ do repositório) ----
         const MUSICAS = [
