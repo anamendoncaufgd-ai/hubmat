@@ -984,10 +984,27 @@
 <div class="flex flex-wrap gap-3"><a href="https://docs.google.com/forms/d/e/1FAIpQLScFWwOz5o3g-XvNnowpcVWbetVBz1yRGh4P4Yl0EZB-x6aZag/viewform" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-sm font-bold text-white bg-sky-500 border-sky-300 hover:bg-sky-400"><i class="fas fa-up-right-from-square" aria-hidden="true"></i>Ver o formulário pronto</a><a href="perguntas-primeiro-dia.xlsx" download class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-sm font-bold text-white bg-emerald-500 border-emerald-300 hover:bg-emerald-400"><i class="fas fa-download" aria-hidden="true"></i>Baixar a planilha de perguntas</a></div></div>
 <h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-table mr-2 text-amber-300"></i>2. Das respostas ao perfil da turma</h4>
 <p class="text-sm text-gray-200 mb-3">O Forms gera uma planilha. Hoje vamos treinar com uma planilha <strong class="text-white">fictícia</strong>, só para aprender o caminho.</p>
-<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Coloque a planilha como fonte no <strong class="text-white">notebook do professor</strong>.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Peça ao notebook um <strong class="text-white">aluno representante da turma</strong>: o que mais apareceu nas respostas.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Leia o resultado com cuidado. Exemplo: muitos com medo de reprovar, de não concluir, ou com dificuldade em demonstrações.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Salve o resultado como o <strong class="text-white">MDPA</strong>, a matriz de diagnóstico e performance do aluno.</span></li></ol>
+<ol class="space-y-3 mb-4"><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">1</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Abra o Gemini, dentro do <strong class="text-white">projeto da sua disciplina</strong>, e anexe a planilha de respostas dos seus alunos.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">2</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Cole o <strong class="text-white">pedido pronto</strong> que está logo abaixo.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">3</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Leia o <strong class="text-white">representante da turma</strong> com cuidado. Exemplo: muitos trabalham e têm pouco tempo de estudo, ou se desmotivam com aulas só expositivas.</span></li><li class="flex gap-3"><span class="shrink-0 w-7 h-7 rounded-full bg-amber-500 text-white text-sm font-extrabold flex items-center justify-center">4</span><span class="text-sm text-gray-200 leading-relaxed pt-0.5">Salve o representante da turma como <strong class="text-white">fonte do seu notebook</strong>.</span></li></ol>
+<div class="rounded-xl bg-black/25 border border-brand-border p-4 mb-4">
+<div class="flex items-center justify-between gap-2 mb-2"><p class="text-sm font-bold text-amber-300"><i class="fas fa-user-group mr-2"></i>Pedido pronto: representante da turma</p><button type="button" data-copiar="plan-pedido-turma" class="text-xs border border-brand-border text-gray-300 hover:text-white px-3 py-1 rounded-lg"><i class="fas fa-copy mr-1"></i>Copiar</button></div>
+<pre id="plan-pedido-turma" class="whitespace-pre-wrap bg-black/30 border border-brand-border rounded-lg p-4 text-sm text-gray-200 font-sans leading-relaxed">Você é um analista pedagógico. A fonte desta conversa é a planilha de respostas do formulário do primeiro dia da minha turma. Cada linha é um aluno, sem nome. Use só o que está na planilha. O curso e a disciplina são os que estão nas instruções deste projeto.
+
+Regras:
+1. Não use nem invente nomes de alunos, professores ou colegas. Se alguma resposta trouxer um nome, não o repita.
+2. Analise a turma como um todo, nunca um aluno isolado.
+3. Ao citar uma resposta, copie as palavras exatas, entre aspas.
+4. Só aponte um padrão se ele aparecer em pelo menos três respostas diferentes. O que aparecer menos vai em "Ouvir com cuidado".
+5. Comece dizendo quantos alunos responderam. Pergunte-me quantos alunos a turma tem e calcule o percentual. Se menos de 70% responderam, avise que o retrato é parcial.
+
+Tarefa: crie o representante da turma, um perfil único que resume o retrato da turma.
+- Nome: escolha o nome de uma pessoa importante da história da matemática ou da história da disciplina indicada nas instruções do projeto. Use o nome só para identificar o perfil, sem contar a vida dessa pessoa. Não indique se é homem ou mulher e use linguagem neutra. Se houver matemáticas relevantes nessa área, pode escolher uma, sem forçar.
+- Conteúdo, em até uma página: origem e rotina (moradia, deslocamento, trabalho, cuidados, tempo de estudo); trajetória (primeira graduação, como vai, relação com a disciplina); motivação (por que escolheu o curso, o que motiva, o que desmotiva); o que ajudou em aulas anteriores.
+- Em cada parte, mostre de onde veio, com citações literais e quantas pessoas disseram algo parecido.
+- Termine com "Ouvir com cuidado" e "Limites deste perfil".
+Entregue em texto simples, em português, sem tabelas.</pre></div>
 <div class="rounded-2xl border-2 border-red-400/60 bg-red-500/10 p-5 mb-5">
 <p class="text-red-200 font-extrabold mb-1"><i class="fas fa-user-shield mr-2"></i>Os dados da turma ficam só com você</p>
-<p class="text-sm text-gray-100 leading-relaxed">A planilha e o MDPA ficam <strong class="text-white">somente no notebook do professor</strong>. Eles nunca vão para o notebook que os alunos recebem.</p></div>
+<p class="text-sm text-gray-100 leading-relaxed">A planilha e o representante da turma ficam <strong class="text-white">somente no notebook do professor</strong>. Eles nunca vão para o notebook que os alunos recebem.</p></div>
 
 <h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-list-check mr-2 text-amber-300"></i>3. Pré-requisitos da primeira aula</h4>
 <p class="text-sm text-gray-200 mb-3">Você não sabe como o aluno chega. Para entender matrizes com frações, ele precisa somar e multiplicar frações. Então mapeie os pré-requisitos <strong class="text-white">só dos dois primeiros conteúdos da ementa</strong>.</p>
@@ -1012,7 +1029,7 @@
 <div class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-pink-500 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg"><i class="fas fa-clipboard-list" aria-hidden="true"></i></div>
 <div><h3 id="plan-b6" class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Planejar a aula</h3>
 <p class="text-pink-100 text-sm sm:text-base mt-1">Playbook e slides, feitos por uma skill e conferidos por você.</p></div></div>
-<p class="text-sm text-gray-200 mb-4">Agora você tem as instruções, a ementa, o MDPA e os pré-requisitos. Uma skill de planejamento lê tudo isso e prepara a aula.</p>
+<p class="text-sm text-gray-200 mb-4">Agora você tem as instruções, a ementa, o representante da turma e os pré-requisitos. Uma skill de planejamento lê tudo isso e prepara a aula.</p>
 <div class="grid sm:grid-cols-3 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
 <p class="font-bold text-pink-300 text-sm mb-1"><i class="fas fa-book-bookmark mr-2"></i>Playbook</p>
 <p class="text-sm text-gray-300 leading-relaxed">Um por aula, bem detalhado, com espaços para o aluno resolver exercícios, se você quiser.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
@@ -1047,7 +1064,7 @@
 <h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-clone mr-2 text-emerald-300"></i>Dois notebooks, dois papéis</h4>
 <div class="grid sm:grid-cols-2 gap-3 mb-4"><div class="rounded-xl bg-black/25 border border-brand-border p-4">
 <p class="font-bold text-emerald-300 text-sm mb-1"><i class="fas fa-lock mr-2"></i>Notebook do professor</p>
-<p class="text-sm text-gray-300 leading-relaxed">Privado. Tem as conversas, o MDPA, a planilha da turma e as suas instruções. É onde você trabalha com o Gemini.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
+<p class="text-sm text-gray-300 leading-relaxed">Privado. Tem as conversas, o representante da turma, a planilha da turma e as suas instruções. É onde você trabalha com o Gemini.</p></div><div class="rounded-xl bg-black/25 border border-brand-border p-4">
 <p class="font-bold text-emerald-300 text-sm mb-1"><i class="fas fa-eye mr-2"></i>Notebook do aluno</p>
 <p class="text-sm text-gray-300 leading-relaxed">Limpo e compartilhado. Só leva o que o aluno pode ver: playbook aprovado, bibliografia, datas e artefatos.</p></div></div>
 <p class="text-sm text-gray-200 mb-4">Por que separar? Segundo a ajuda oficial do Google, notebook com conversas do Gemini <strong class="text-white">não pode ser compartilhado</strong>, e notebook compartilhado não aparece no Gemini. Por isso você cria um notebook novo para os alunos.</p>
@@ -1070,7 +1087,7 @@
 <h4 class="text-lg font-extrabold text-white mt-7 mb-3"><i class="fas fa-user-shield mr-2 text-emerald-300"></i>Privacidade</h4>
 <div class="rounded-2xl border-2 border-red-400/60 bg-red-500/10 p-5 mb-5">
 <p class="text-red-200 font-extrabold mb-1"><i class="fas fa-ban mr-2"></i>Regra central</p>
-<p class="text-sm text-gray-100 leading-relaxed">O notebook do aluno <strong class="text-white">nunca</strong> recebe planilha de respostas, notas, MDPA ou qualquer dado da turma.</p></div>
+<p class="text-sm text-gray-100 leading-relaxed">O notebook do aluno <strong class="text-white">nunca</strong> recebe planilha de respostas, notas, o representante da turma ou qualquer dado da turma.</p></div>
 <ul class="text-sm text-gray-200 space-y-2 mb-4 list-disc pl-5">
 <li>Avise a turma, logo no primeiro dia, que vocês vão usar o notebook.</li>
 <li>Combine que dados pessoais e assuntos íntimos não entram nas conversas.</li>
@@ -1078,9 +1095,12 @@
 </ul>
 <section class="rounded-2xl border-2 border-green-400/50 bg-green-500/10 p-6 mt-8" aria-labelledby="plan-m5">
 <h3 id="plan-m5" class="text-2xl font-extrabold text-green-200 mb-3"><i class="fas fa-list-check mr-2"></i>Sua missão agora</h3>
-<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Crie o notebook do aluno e coloque o playbook aprovado como fonte.</li><li>Escolha <strong class="text-white">um artefato</strong> para gerar, por exemplo um mapa mental.</li><li>Confira que nada da turma (planilha, MDPA, notas) foi para esse notebook.</li></ol></section>
+<ol class="text-sm text-gray-200 space-y-2 list-decimal pl-5"><li>Crie o notebook do aluno e coloque o playbook aprovado como fonte.</li><li>Escolha <strong class="text-white">um artefato</strong> para gerar, por exemplo um mapa mental.</li><li>Confira que nada da turma (planilha, representante da turma, notas) foi para esse notebook.</li></ol></section>
 </section>
 </div>
+<div class="mt-10 pt-4 border-t border-brand-border">
+<p class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Referências</p>
+<p class="text-xs text-gray-400 leading-relaxed">MDPA, Matriz de Diagnóstico e Performance do Aluno. Profa. Dra. Beatriz Bonadiman, Genz Educação.</p></div>
 </div>
 
                 <!-- ABA: MÚSICAS DAS AULAS -->
@@ -2419,10 +2439,10 @@
             } catch (err) { showToast('Não foi possível copiar o texto.', 'error'); }
         }
         delegar('tab-personalizacao', '#skill-copiar', 'click', (e, b) => copiarGenerico(SKILL_MD, b));
-        document.getElementById('tab-personalizacao').addEventListener('click', (e) => {
+        ['tab-personalizacao', 'tab-planejamento'].forEach(idAba => document.getElementById(idAba).addEventListener('click', (e) => {
             const b = e.target.closest('[data-copiar]'); if (!b) return;
             const alvo = document.getElementById(b.dataset.copiar); if (alvo) copiarGenerico(alvo.textContent, b);
-        });
+        }));
 
 
         // ---- Aula de Personalização: três partes ----
